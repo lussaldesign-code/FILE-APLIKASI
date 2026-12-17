@@ -1,0 +1,14 @@
+{
+  "name": "wicraft-bot-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node bot.mjs"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.21",
+    "qrcode": "1.5.4",
+    "pino": "9.6.0"
+  }
+}
