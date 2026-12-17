@@ -1,0 +1,11 @@
+services:
+  wicraft:
+    build: .
+    network_mode: host
+    environment:
+      ALSTORE_SERVER_ID: ${ALSTORE_SERVER_ID:?Masukkan ID di .env}
+      ALSTORE_API_KEY: ${ALSTORE_API_KEY:?Masukkan kunci di .env}
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
